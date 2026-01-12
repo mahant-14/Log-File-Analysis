@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="/static/style.css">
+    </head>
+    <body>
+        <h2>Plots</h2>
+
+        <form method="post">
+            From: <input name="from">
+            To: <input name="to">
+            <button type="submit">Filter</button>
+        </form>
+
+        <img src="/static/plots/events_time.png"><br>
+        <img src="/static/plots/level_dist.png"><br>
+        <img src="/static/plots/event_code.png"><br>
+
+        <a href="/download/plot/events_time.png">Download Events Plot</a><br>
+        <a href="/download/plot/level_dist.png">Download Level Plot</a><br>
+        <a href="/download/plot/event_code.png">Download Event Plot</a>
+    </body>
+</html>
